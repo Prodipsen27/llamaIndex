@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Detailed Workflow Visualization</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #1e293b; display: flex; flex-direction: column; align-items: center; padding: 2rem; margin: 0; }
+        .container { background: white; padding: 3rem; border-radius: 1.5rem; width: 95%; max-width: 1400px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); border: 1px solid #e2e8f0; }
+        h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.5rem; color: #0f172a; }
+        p { color: #64748b; margin-bottom: 2.5rem; font-size: 1.1rem; }
+        .mermaid { display: flex; justify-content: center; }
+    </style>
+</head>
+<body>
+    <h1>Detailed Workflow Flow</h1>
+    <p>Visualizing Events and Step Handlers for <code>multiAgent.js</code></p>
+    <div class="container">
+        <div class="mermaid">
+graph LR
+    %% Style Definitions
+    classDef stepStyle fill:#add8e6,stroke:#333,stroke-width:1px,color:#000,rx:5,ry:5
+    classDef startStyle fill:#e0b0ff,stroke:#333,stroke-width:1px,color:#000
+    classDef stopStyle fill:#ffb07c,stroke:#333,stroke-width:1px,color:#000
+    classDef eventStyle fill:#90ee90,stroke:#333,stroke-width:1px,color:#000
+
+        </div>
+    </div>
+    <script>
+        mermaid.initialize({ 
+            startOnLoad: true, 
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#add8e6',
+                edgeColor: '#64748b',
+                fontFamily: 'Inter'
+            },
+            flowchart: { 
+                curve: 'basis',
+                padding: 20
+            }
+        });
+    </script>
+</body>
+</html>
+    

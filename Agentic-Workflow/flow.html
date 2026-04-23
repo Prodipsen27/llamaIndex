@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Workflow Visualization</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body { font-family: sans-serif; background: #0f172a; color: white; display: flex; flex-direction: column; align-items: center; padding: 2rem; }
+        .container { background: #1e293b; padding: 2rem; border-radius: 1rem; width: 90%; max-width: 1200px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .mermaid { background: white; padding: 2rem; border-radius: 0.5rem; display: flex; justify-content: center; }
+        h1 { background: linear-gradient(to right, #60a5fa, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 2rem; margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <h1>Workflow Visualization</h1>
+    <div class="container">
+        <div class="mermaid">
+graph TD
+    startEvent([<b>startEvent</b>])
+    style startEvent fill:#f9f,stroke:#333,stroke-width:2px
+    jokeIdeaEvent[jokeIdeaEvent]
+    refinedJokeEvent[refinedJokeEvent]
+    stopEvent([<b>stopEvent</b>])
+    style stopEvent fill:#00ff00,stroke:#333,stroke-width:2px
+    startEvent --> jokeIdeaEvent
+    jokeIdeaEvent --> refinedJokeEvent
+    refinedJokeEvent --> stopEvent
+    refinedJokeEvent --> jokeIdeaEvent
+
+        </div>
+    </div>
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { useMaxWidth: true, htmlLabels: true } });
+    </script>
+</body>
+</html>
+    
